@@ -4,6 +4,8 @@ Akses hasil deploy disini: https://djournl.up.railway.app/
 
 Jurnal harian dengan mood tracker (beberapa catatan per hari), dashboard tren mood, pengamatan pola AI mingguan, dan rangkuman kegiatan AI — versi standalone yang bisa dijalankan sendiri atau di-deploy ke server mana pun.
 
+![Kartu tulis Hari Ini: mode Harian langkah 1 dari 4 dengan catatan dan pilihan mood](docs/screenshots/hari-ini.png)
+
 ## Fitur
 
 - **Hari ini** — halaman dibuka langsung pada **kartu tulis**, fitur utamanya: kartu terbesar di halaman, berisi pilihan mode, pertanyaan, kotak tulis, foto, perasaan hari ini, dan tombol simpan. Tulis dengan mode Harian (empat langkah tetap + rangkuman AI; ini yang terbuka duluan) atau Check Up (pertanyaan acak). Tiap catatan bisa diberi **foto** dari kamera atau galeri (maksimal 4 per catatan; catatan boleh hanya berisi foto). Kartu **Hari ini di masa lalu** menampilkan catatanmu seminggu, sebulan, 3 dan 6 bulan lalu, serta tanggal yang sama di tahun-tahun sebelumnya.
